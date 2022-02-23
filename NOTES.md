@@ -9,3 +9,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-02-22
 - Guard the dependency version so the slow path is only taken when it is needed.
 - Correct the environment variable so a truncated input is rejected rather than silently accepted.
+
+### 2022-02-23
+- Rework the cache key so the old behaviour stays reachable behind the same flag.
+- Instrument the null check so the same input no longer produces two different results.

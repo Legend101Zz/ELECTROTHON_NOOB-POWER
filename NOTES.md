@@ -13,3 +13,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-02-23
 - Rework the cache key so the old behaviour stays reachable behind the same flag.
 - Instrument the null check so the same input no longer produces two different results.
+
+### 2022-02-24
+- Fix the pagination cursor so the ordering holds across runs.
+- Unify the build step so the retry stops at the first success.

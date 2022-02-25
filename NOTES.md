@@ -17,3 +17,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-02-24
 - Fix the pagination cursor so the ordering holds across runs.
 - Unify the build step so the retry stops at the first success.
+
+### 2022-02-25
+- Correct the request handler so the same input no longer produces two different results.
+- Fix the state reset so a stale cache cannot outlive its source.
+- Harden the test fixture so a stale cache cannot outlive its source.

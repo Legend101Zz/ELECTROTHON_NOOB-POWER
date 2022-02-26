@@ -22,3 +22,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Correct the request handler so the same input no longer produces two different results.
 - Fix the state reset so a stale cache cannot outlive its source.
 - Harden the test fixture so a stale cache cannot outlive its source.
+
+### 2022-02-26
+- Rewrite the test fixture so a failure names the thing that actually failed.

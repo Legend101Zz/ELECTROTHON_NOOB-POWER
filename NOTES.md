@@ -25,3 +25,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-02-26
 - Rewrite the test fixture so a failure names the thing that actually failed.
+
+### 2022-02-27
+- Split the pagination cursor so a truncated input is rejected rather than silently accepted.
+- Validate the null check so the error survives the round trip instead of being flattened.
+- Guard the file watcher so the slow path is only taken when it is needed.

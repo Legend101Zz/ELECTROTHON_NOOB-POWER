@@ -30,3 +30,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Split the pagination cursor so a truncated input is rejected rather than silently accepted.
 - Validate the null check so the error survives the round trip instead of being flattened.
 - Guard the file watcher so the slow path is only taken when it is needed.
+
+### 2022-02-28
+- Validate the cache key so the reported count matches the count actually performed.
+- Simplify the read path so the retry stops at the first success.

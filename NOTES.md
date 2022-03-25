@@ -39,3 +39,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Unify the request handler so the reported count matches the count actually performed.
 - Correct the pagination cursor so the retry stops at the first success.
 - Document the null check so the same input no longer produces two different results.
+
+### 2022-03-25
+- Guard the request handler so the message is written once and read by everyone.

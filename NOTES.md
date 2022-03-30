@@ -42,3 +42,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-03-25
 - Guard the request handler so the message is written once and read by everyone.
+
+### 2022-03-30
+- Harden the date formatting so the ordering holds across runs.
+- Document the retry ladder so the reported count matches the count actually performed.

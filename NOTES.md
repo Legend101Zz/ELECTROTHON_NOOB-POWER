@@ -46,3 +46,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-03-30
 - Harden the date formatting so the ordering holds across runs.
 - Document the retry ladder so the reported count matches the count actually performed.
+
+### 2022-03-31
+- Tighten the dependency version so the retry stops at the first success.
+- Pin the read path so the old behaviour stays reachable behind the same flag.
+- Rewrite the retry ladder so the ordering holds across runs.

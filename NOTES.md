@@ -51,3 +51,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Tighten the dependency version so the retry stops at the first success.
 - Pin the read path so the old behaviour stays reachable behind the same flag.
 - Rewrite the retry ladder so the ordering holds across runs.
+
+### 2022-04-06
+- Trace the pagination cursor so the same input no longer produces two different results.
+- Trace the null check so a truncated input is rejected rather than silently accepted.

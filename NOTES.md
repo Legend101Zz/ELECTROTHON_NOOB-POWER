@@ -55,3 +55,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-04-06
 - Trace the pagination cursor so the same input no longer produces two different results.
 - Trace the null check so a truncated input is rejected rather than silently accepted.
+
+### 2022-04-07
+- Trace the error message so the narrow case stops going through the wide path.
+- Rework the file watcher so the error survives the round trip instead of being flattened.

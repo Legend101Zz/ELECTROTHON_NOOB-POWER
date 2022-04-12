@@ -59,3 +59,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-04-07
 - Trace the error message so the narrow case stops going through the wide path.
 - Rework the file watcher so the error survives the round trip instead of being flattened.
+
+### 2022-04-12
+- Rework the input validation so the old behaviour stays reachable behind the same flag.

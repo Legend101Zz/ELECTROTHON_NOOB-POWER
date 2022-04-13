@@ -62,3 +62,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-04-12
 - Rework the input validation so the old behaviour stays reachable behind the same flag.
+
+### 2022-04-13
+- Correct the date formatting so a truncated input is rejected rather than silently accepted.
+- Rewrite the input validation so the two paths can no longer disagree.
+- Validate the test fixture so the same input no longer produces two different results.

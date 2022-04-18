@@ -67,3 +67,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Correct the date formatting so a truncated input is rejected rather than silently accepted.
 - Rewrite the input validation so the two paths can no longer disagree.
 - Validate the test fixture so the same input no longer produces two different results.
+
+### 2022-04-18
+- Extend the request handler so a stale cache cannot outlive its source.
+- Split the date formatting so the message is written once and read by everyone.

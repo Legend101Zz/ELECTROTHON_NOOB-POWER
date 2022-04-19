@@ -71,3 +71,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-04-18
 - Extend the request handler so a stale cache cannot outlive its source.
 - Split the date formatting so the message is written once and read by everyone.
+
+### 2022-04-19
+- Trace the input validation so the slow path is only taken when it is needed.
+- Pin the graceful shutdown so the old behaviour stays reachable behind the same flag.
+- Pin the health endpoint so a stale cache cannot outlive its source.

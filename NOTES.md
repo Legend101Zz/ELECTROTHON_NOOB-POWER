@@ -76,3 +76,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Trace the input validation so the slow path is only taken when it is needed.
 - Pin the graceful shutdown so the old behaviour stays reachable behind the same flag.
 - Pin the health endpoint so a stale cache cannot outlive its source.
+
+### 2022-04-24
+- Tighten the graceful shutdown so the two paths can no longer disagree.
+- Validate the test fixture so the ordering holds across runs.
+- Extend the health endpoint so the slow path is only taken when it is needed.

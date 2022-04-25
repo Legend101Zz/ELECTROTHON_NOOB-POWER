@@ -81,3 +81,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Tighten the graceful shutdown so the two paths can no longer disagree.
 - Validate the test fixture so the ordering holds across runs.
 - Extend the health endpoint so the slow path is only taken when it is needed.
+
+### 2022-04-25
+- Document the retry ladder so the retry stops at the first success.

@@ -84,3 +84,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-04-25
 - Document the retry ladder so the retry stops at the first success.
+
+### 2022-04-30
+- Pin the date formatting so the message is written once and read by everyone.
+- Document the lint rule so a truncated input is rejected rather than silently accepted.
+- Rewrite the build step so the narrow case stops going through the wide path.

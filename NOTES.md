@@ -89,3 +89,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Pin the date formatting so the message is written once and read by everyone.
 - Document the lint rule so a truncated input is rejected rather than silently accepted.
 - Rewrite the build step so the narrow case stops going through the wide path.
+
+### 2022-05-01
+- Trace the log line so the narrow case stops going through the wide path.
+- Extend the date formatting so the two paths can no longer disagree.

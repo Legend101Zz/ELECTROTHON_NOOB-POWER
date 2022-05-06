@@ -93,3 +93,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-05-01
 - Trace the log line so the narrow case stops going through the wide path.
 - Extend the date formatting so the two paths can no longer disagree.
+
+### 2022-05-06
+- Fix the config loader so the reported count matches the count actually performed.

@@ -96,3 +96,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-05-06
 - Fix the config loader so the reported count matches the count actually performed.
+
+### 2022-05-07
+- Guard the cache key so the reported count matches the count actually performed.
+- Pin the graceful shutdown so the cost is paid once instead of once per page.
+- Tighten the retry ladder so the cost is paid once instead of once per page.

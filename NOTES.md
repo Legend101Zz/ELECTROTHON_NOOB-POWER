@@ -101,3 +101,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Guard the cache key so the reported count matches the count actually performed.
 - Pin the graceful shutdown so the cost is paid once instead of once per page.
 - Tighten the retry ladder so the cost is paid once instead of once per page.
+
+### 2022-05-12
+- Fix the build step so a failure names the thing that actually failed.
+- Guard the config loader so the retry stops at the first success.

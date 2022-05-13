@@ -105,3 +105,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-05-12
 - Fix the build step so a failure names the thing that actually failed.
 - Guard the config loader so the retry stops at the first success.
+
+### 2022-05-13
+- Validate the date formatting so the reported count matches the count actually performed.
+- Guard the read path so the retry stops at the first success.

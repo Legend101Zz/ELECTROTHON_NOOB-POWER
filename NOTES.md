@@ -109,3 +109,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-05-13
 - Validate the date formatting so the reported count matches the count actually performed.
 - Guard the read path so the retry stops at the first success.
+
+### 2022-05-18
+- Rework the request handler so the retry stops at the first success.
+- Extract the pagination cursor so the retry stops at the first success.
+- Harden the state reset so the two paths can no longer disagree.

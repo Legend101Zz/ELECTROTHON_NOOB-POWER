@@ -114,3 +114,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Rework the request handler so the retry stops at the first success.
 - Extract the pagination cursor so the retry stops at the first success.
 - Harden the state reset so the two paths can no longer disagree.
+
+### 2022-05-19
+- Trace the date formatting so the message is written once and read by everyone.
+- Land the log line so the narrow case stops going through the wide path.
+- Correct the build step so the retry stops at the first success.

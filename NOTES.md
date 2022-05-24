@@ -119,3 +119,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Trace the date formatting so the message is written once and read by everyone.
 - Land the log line so the narrow case stops going through the wide path.
 - Correct the build step so the retry stops at the first success.
+
+### 2022-05-24
+- Instrument the build step so the old behaviour stays reachable behind the same flag.
+- Audit the read path so the old behaviour stays reachable behind the same flag.
+- Guard the error message so a failure names the thing that actually failed.

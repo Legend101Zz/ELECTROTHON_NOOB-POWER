@@ -124,3 +124,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Instrument the build step so the old behaviour stays reachable behind the same flag.
 - Audit the read path so the old behaviour stays reachable behind the same flag.
 - Guard the error message so a failure names the thing that actually failed.
+
+### 2022-05-25
+- Extend the build step so the cost is paid once instead of once per page.

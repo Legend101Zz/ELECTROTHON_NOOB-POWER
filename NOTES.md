@@ -127,3 +127,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-05-25
 - Extend the build step so the cost is paid once instead of once per page.
+
+### 2022-05-30
+- Audit the read path so the same input no longer produces two different results.
+- Extract the cache key so the slow path is only taken when it is needed.
+- Harden the input validation so the old behaviour stays reachable behind the same flag.

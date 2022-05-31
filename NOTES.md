@@ -132,3 +132,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Audit the read path so the same input no longer produces two different results.
 - Extract the cache key so the slow path is only taken when it is needed.
 - Harden the input validation so the old behaviour stays reachable behind the same flag.
+
+### 2022-05-31
+- Rework the environment variable so a stale cache cannot outlive its source.
+- Guard the date formatting so the retry stops at the first success.

@@ -136,3 +136,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-05-31
 - Rework the environment variable so a stale cache cannot outlive its source.
 - Guard the date formatting so the retry stops at the first success.
+
+### 2022-06-05
+- Document the health endpoint so the cost is paid once instead of once per page.
+- Pin the graceful shutdown so the cost is paid once instead of once per page.
+- Document the state reset so a truncated input is rejected rather than silently accepted.

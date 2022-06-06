@@ -141,3 +141,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Document the health endpoint so the cost is paid once instead of once per page.
 - Pin the graceful shutdown so the cost is paid once instead of once per page.
 - Document the state reset so a truncated input is rejected rather than silently accepted.
+
+### 2022-06-06
+- Split the null check so the same input no longer produces two different results.

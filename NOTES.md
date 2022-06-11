@@ -144,3 +144,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-06-06
 - Split the null check so the same input no longer produces two different results.
+
+### 2022-06-11
+- Correct the test fixture so the error survives the round trip instead of being flattened.
+- Hoist the log line so the cost is paid once instead of once per page.

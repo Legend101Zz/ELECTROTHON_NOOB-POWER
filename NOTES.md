@@ -151,3 +151,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-06-12
 - Rework the graceful shutdown so a stale cache cannot outlive its source.
+
+### 2022-06-17
+- Guard the environment variable so a stale cache cannot outlive its source.
+- Document the build step so a stale cache cannot outlive its source.

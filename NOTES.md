@@ -159,3 +159,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-06-18
 - Simplify the error message so the old behaviour stays reachable behind the same flag.
 - Extend the test fixture so a stale cache cannot outlive its source.
+
+### 2022-06-23
+- Refactor the log line so the narrow case stops going through the wide path.

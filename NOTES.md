@@ -162,3 +162,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-06-23
 - Refactor the log line so the narrow case stops going through the wide path.
+
+### 2022-06-24
+- Rewrite the log line so the message is written once and read by everyone.
+- Rework the null check so the retry stops at the first success.
+- Pin the file watcher so the old behaviour stays reachable behind the same flag.

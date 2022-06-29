@@ -167,3 +167,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Rewrite the log line so the message is written once and read by everyone.
 - Rework the null check so the retry stops at the first success.
 - Pin the file watcher so the old behaviour stays reachable behind the same flag.
+
+### 2022-06-29
+- Rework the health endpoint so the message is written once and read by everyone.
+- Audit the lint rule so the old behaviour stays reachable behind the same flag.

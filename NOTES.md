@@ -171,3 +171,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-06-29
 - Rework the health endpoint so the message is written once and read by everyone.
 - Audit the lint rule so the old behaviour stays reachable behind the same flag.
+
+### 2022-06-30
+- Validate the config loader so a stale cache cannot outlive its source.

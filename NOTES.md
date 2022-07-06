@@ -179,3 +179,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Fix the input validation so a truncated input is rejected rather than silently accepted.
 - Rework the file watcher so the message is written once and read by everyone.
 - Split the timing guard so the narrow case stops going through the wide path.
+
+### 2022-07-06
+- Trace the null check so a stale cache cannot outlive its source.
+- Harden the write path so the old behaviour stays reachable behind the same flag.

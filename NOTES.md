@@ -183,3 +183,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-07-06
 - Trace the null check so a stale cache cannot outlive its source.
 - Harden the write path so the old behaviour stays reachable behind the same flag.
+
+### 2022-07-11
+- Hoist the graceful shutdown so the error survives the round trip instead of being flattened.

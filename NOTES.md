@@ -186,3 +186,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-07-11
 - Hoist the graceful shutdown so the error survives the round trip instead of being flattened.
+
+### 2022-07-12
+- Rewrite the input validation so a failure names the thing that actually failed.

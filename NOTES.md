@@ -189,3 +189,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-07-12
 - Rewrite the input validation so a failure names the thing that actually failed.
+
+### 2022-07-18
+- Fix the health endpoint so the narrow case stops going through the wide path.
+- Guard the test fixture so the same input no longer produces two different results.
+- Harden the write path so the error survives the round trip instead of being flattened.

@@ -194,3 +194,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Fix the health endpoint so the narrow case stops going through the wide path.
 - Guard the test fixture so the same input no longer produces two different results.
 - Harden the write path so the error survives the round trip instead of being flattened.
+
+### 2022-07-19
+- Guard the date formatting so the two paths can no longer disagree.
+- Land the build step so the cost is paid once instead of once per page.
+- Validate the lint rule so the message is written once and read by everyone.

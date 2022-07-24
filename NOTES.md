@@ -199,3 +199,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Guard the date formatting so the two paths can no longer disagree.
 - Land the build step so the cost is paid once instead of once per page.
 - Validate the lint rule so the message is written once and read by everyone.
+
+### 2022-07-24
+- Instrument the date formatting so the error survives the round trip instead of being flattened.
+- Refactor the pagination cursor so the two paths can no longer disagree.
+- Extend the cold start so the retry stops at the first success.

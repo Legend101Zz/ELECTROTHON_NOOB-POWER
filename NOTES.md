@@ -204,3 +204,8 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Instrument the date formatting so the error survives the round trip instead of being flattened.
 - Refactor the pagination cursor so the two paths can no longer disagree.
 - Extend the cold start so the retry stops at the first success.
+
+### 2022-07-25
+- Instrument the graceful shutdown so a stale cache cannot outlive its source.
+- Unify the log line so the error survives the round trip instead of being flattened.
+- Instrument the dependency version so the error survives the round trip instead of being flattened.

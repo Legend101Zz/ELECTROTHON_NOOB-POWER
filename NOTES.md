@@ -209,3 +209,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 - Instrument the graceful shutdown so a stale cache cannot outlive its source.
 - Unify the log line so the error survives the round trip instead of being flattened.
 - Instrument the dependency version so the error survives the round trip instead of being flattened.
+
+### 2022-07-30
+- Split the build step so the retry stops at the first success.

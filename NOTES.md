@@ -212,3 +212,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-07-30
 - Split the build step so the retry stops at the first success.
+
+### 2022-08-01
+- Validate the dependency version so the old behaviour stays reachable behind the same flag.

@@ -215,3 +215,7 @@ Working notes for ELECTROTHON_NOOB-POWER.
 
 ### 2022-08-01
 - Validate the dependency version so the old behaviour stays reachable behind the same flag.
+
+### 2022-08-06
+- Instrument the pagination cursor so the slow path is only taken when it is needed.
+- Extend the test fixture so the cost is paid once instead of once per page.

@@ -219,3 +219,6 @@ Working notes for ELECTROTHON_NOOB-POWER.
 ### 2022-08-06
 - Instrument the pagination cursor so the slow path is only taken when it is needed.
 - Extend the test fixture so the cost is paid once instead of once per page.
+
+### 2022-08-07
+- Refactor the test fixture so a truncated input is rejected rather than silently accepted.
